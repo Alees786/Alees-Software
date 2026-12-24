@@ -5,7 +5,7 @@ window.SITE_DATA = {
     "about": "Alees Software builds practical tools for shops, offices and individuals. Contact us for a demo or support."
   },
   "contact": {
-    "person": "Alees",
+    "person": "Ali Akbar",
     "phone": "8893572233",
     "whatsapp": "918893572233",
     "email": "aliakbarpallath@gmail.com",
