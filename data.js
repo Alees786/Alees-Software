@@ -19,12 +19,12 @@ window.SITE_DATA = {
   "products": [
     {
       "id": "alees-software",
-      "name": "Alees Software",
-      "version": "1.0",
+      "name": "Alif laila",
+      "version": "9.0",
       "platform": "Windows",
       "summary": "Details coming soon. Contact us to know more.",
       "features": [],
-      "price": "",
+      "price": "199",
       "image": "",
       "downloadUrl": "",
       "paymentLink": "",
