@@ -12,21 +12,39 @@ window.SITE_DATA = {
     "address": ""
   },
   "payment": {
-    "upiId": "",
-    "payeeName": "Alees",
+    "upiId": "9633716123@ptsbi",
+    "payeeName": "Ali Akbar",
     "note": "After paying, send the payment screenshot on WhatsApp. We verify it and share your download link."
   },
   "products": [
     {
       "id": "alees-software",
-      "name": "Alif laila",
+      "name": "Alees Gadgets",
       "version": "9.0",
       "platform": "Windows",
-      "summary": "Details coming soon. Contact us to know more.",
-      "features": [],
+      "summary": "Alees Gadgets puts small, useful gadgets on your computer desktop: clocks, a calendar, weather, a sticky note, timers, a to-do list, an eye-rest reminder, an attendance register for teachers and more. Each gadget is a small window that stays on your desktop. You choose which gadgets to show, where they sit, how big they are and how they look.",
+      "features": [
+        "Digital clock",
+        "Analogue clock",
+        "Calendar",
+        "Weather",
+        "Sticky note",
+        "Stopwatch",
+        "Countdown",
+        "Reminders",
+        "Hourglass timer",
+        "To-do list",
+        "Eye rest (20-20-20)",
+        "Attendance Register",
+        "Shut down, restart, lock",
+        "Calculator",
+        "Unit converter",
+        "Photo slideshow",
+        "System info, CPU meter, Network speed"
+      ],
       "price": "199",
       "image": "",
-      "downloadUrl": "",
+      "downloadUrl": "https://drive.google.com/file/d/1SPv8hbHuxGbrAuj58o2hAvh8DEOcPmSW/view?usp=sharing",
       "paymentLink": "",
       "visible": true
     }
