@@ -12,7 +12,7 @@ window.SITE_DATA = {
     "address": ""
   },
   "payment": {
-    "upiId": "",
+    "upiId": "9633716123@ptsbi",
     "payeeName": "Alees",
     "note": "After paying, send the payment screenshot on WhatsApp. We verify it and share your download link."
   },
