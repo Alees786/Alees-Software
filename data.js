@@ -31,7 +31,8 @@ window.SITE_DATA = {
       "image": "",
       "downloadUrl": "",
       "paymentLink": "",
-      "visible": true
+      "visible": true,
+      "screenshots": []
     }
   ],
   "faqs": [
