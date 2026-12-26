@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alees Software</title>
+<meta name="description" content="Alees Software: download and buy our software.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#" id="logo">Alees Software</a>
+  <nav><a href="#software" data-t="software">Software</a><a href="#faq" id="faqNav" data-t="faq" hidden>Help / FAQ</a><a href="#contact" data-t="contact">Contact</a><button class="btn alt small" id="langBtn">മലയാളം</button></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1 id="tagline"></h1>
+  <p id="about"></p>
+  <a class="btn gold" href="#software" data-t="view">View software</a>
+</div></div>
+
+<section id="software"><div class="wrap">
+  <h2 data-t="ours">Our software</h2>
+  <div class="grid" id="products"></div>
+</div></section>
+
+<section id="reviews" hidden><div class="wrap">
+  <h2 data-t="reviews">Customer reviews</h2>
+  <div class="grid" id="reviewList"></div>
+</div></section>
+
+<section id="faq" hidden><div class="wrap">
+  <h2 data-t="faq">Help / FAQ</h2>
+  <div id="faqList" class="stack"></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 data-t="contactUs">Contact us</h2>
+  <div class="two">
+    <div class="card" id="contactCard"></div>
+    <form class="card" id="enquiry">
+      <label><span data-t="name">Your name</span><input id="eName" required></label>
+      <label><span data-t="message">Message</span><textarea id="eMsg" rows="4" required></textarea></label>
+      <div class="row"><button class="btn wa" data-t="sendWa">Send on WhatsApp</button>
+      <button type="button" class="btn alt" id="eMail" data-t="sendMail">Send by email</button></div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap" id="foot"></div></footer>
+
+<dialog id="buy">
+  <h3 id="buyTitle"></h3>
+  <div class="price" id="buyPrice"></div>
+  <div id="qr"></div>
+  <p class="hint" id="upiText"></p>
+  <p id="buyNote" style="margin:10px 0"></p>
+  <div class="row">
+    <a class="btn" id="upiApp" data-t="upiApp">Pay with UPI app</a>
+    <a class="btn gold" id="payLink" target="_blank" rel="noopener" data-t="payOnline">Pay online</a>
+    <a class="btn wa" id="buyWa" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+    <button class="btn alt" onclick="this.closest('dialog').close()" data-t="close">Close</button>
+  </div>
+</dialog>
+
+<script src="assets/qrcode.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
