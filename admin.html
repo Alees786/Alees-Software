@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin - Alees Software</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><span class="logo">Admin panel</span><nav><a href="index.html">View website</a></nav></div></header>
+<main class="wrap" style="padding-top:24px;padding-bottom:48px;display:grid;gap:20px">
+
+<div class="card">
+  <h3>1. Connect to GitHub <span class="hint">(needed only to publish)</span></h3>
+  <div class="two">
+    <label>GitHub username<input id="ghOwner" autocomplete="off"></label>
+    <label>Repository name<input id="ghRepo" autocomplete="off"></label>
+    <label>Branch<input id="ghBranch" value="main"></label>
+    <label>Access token<input id="ghToken" type="password" autocomplete="off"></label>
+  </div>
+  <label><input type="checkbox" id="ghRemember">Remember the token on this device (only on your own computer or phone)</label>
+  <div class="row"><button class="btn" id="connect">Connect and load</button><button class="btn alt" id="forget">Forget token</button></div>
+</div>
+
+<div class="card">
+  <h3>2. Website and contact</h3>
+  <div class="two" id="fields"></div>
+</div>
+
+<div class="card">
+  <h3>3. Software</h3>
+  <p class="hint">Price: leave empty for "Contact for price", 0 for free. The download link below is visible to everyone, so for paid software put only a trial version there.</p>
+  <div id="list" style="display:grid;gap:14px"></div>
+  <div><button class="btn alt" id="add">+ Add software</button></div>
+</div>
+
+<div class="card" style="position:sticky;bottom:0">
+  <div class="row">
+    <button class="btn gold" id="publish">Publish to website</button>
+    <button class="btn alt" id="preview">Preview</button>
+    <button class="btn alt" id="download">Download data.js</button>
+  </div>
+  <p id="status" role="status">Loading…</p>
+</div>
+</main>
+<script src="assets/common.js"></script>
+<script src="assets/admin.js"></script>
+</body>
+</html>
